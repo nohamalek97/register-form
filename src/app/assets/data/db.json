@@ -1,0 +1,32 @@
+{
+    "labels": [
+        "January",
+        "February",
+        "March",
+        "April"
+    ],
+    "datasets": [
+        {
+            "data": [
+                65,
+                59,
+                80,
+                81
+            ],
+            "label": "Series A",
+            "borderColor": "#FF5733",
+            "backgroundColor": "rgba(255, 87, 51, 0.2)"
+        },
+        {
+            "data": [
+                28,
+                48,
+                40,
+                19
+            ],
+            "label": "Series B",
+            "borderColor": "#33FF57",
+            "backgroundColor": "rgba(51, 255, 87, 0.2)"
+        }
+    ]
+}
